@@ -1,0 +1,26 @@
+{
+  "name": "miniblog",
+  "version": "1.0.0",
+  "description": "just a mini blog with expres js",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammadkhoddami/miniBlog.git"
+  },
+  "author": "mohammad hasan khoddami",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mohammadkhoddami/miniBlog/issues"
+  },
+  "homepage": "https://github.com/mohammadkhoddami/miniBlog#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.7.0"
+  }
+}
